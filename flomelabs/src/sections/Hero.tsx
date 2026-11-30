@@ -1,7 +1,6 @@
 import { ArrowDown } from 'lucide-react'
 import type { CSSProperties } from 'react'
 import { Button } from '../components/ui/Button'
-import { HeroVisual } from '../components/visuals/HeroVisual'
 
 const delay = (ms: number) => ({ '--enter-delay': `${ms}ms` }) as CSSProperties
 
@@ -22,7 +21,7 @@ export function Hero() {
       />
 
       <div className="relative mx-auto flex min-h-svh max-w-site flex-col px-6 pb-10 pt-28 sm:pt-32 lg:pt-36">
-        <div className="grid flex-1 items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-8">
+        <div className="flex flex-1 items-center">
           <div>
             <h1
               className="enter max-w-[15ch] font-display text-[clamp(3.2rem,7.2vw,7.4rem)] font-semibold leading-[0.92] tracking-[-0.06em] text-balance"
@@ -44,12 +43,6 @@ export function Hero() {
               <Button href="#studio" variant="outline-dark">
                 Discover the studio
               </Button>
-            </div>
-          </div>
-
-          <div className="relative lg:-mr-8">
-            <div className="enter-visual" style={delay(380)}>
-              <HeroVisual />
             </div>
           </div>
         </div>
