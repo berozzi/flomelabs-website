@@ -28,10 +28,7 @@ export function WhatWeCreate() {
             <article className="group relative flex h-full min-h-[560px] flex-col overflow-hidden rounded-card bg-paper p-7 text-ink sm:p-9">
               <div className="flex items-start justify-between gap-6">
                 <div>
-                  <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-muted">
-                    01 / Applications
-                  </p>
-                  <h3 className="mt-4 font-display text-3xl font-semibold tracking-[-0.03em]">
+                  <h3 className="font-display text-3xl font-semibold tracking-[-0.03em]">
                     Useful tools.
                     <br />
                     Better experiences.
@@ -62,10 +59,7 @@ export function WhatWeCreate() {
             <article className="group relative flex h-full min-h-[560px] flex-col overflow-hidden rounded-card border border-paper/10 bg-ink-soft p-7 sm:p-9">
               <div className="flex items-start justify-between gap-6">
                 <div>
-                  <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-paper/45">
-                    02 / Games
-                  </p>
-                  <h3 className="mt-4 font-display text-3xl font-semibold tracking-[-0.03em]">
+                  <h3 className="font-display text-3xl font-semibold tracking-[-0.03em]">
                     New worlds.
                     <br />
                     New experiences.

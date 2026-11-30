@@ -1,4 +1,3 @@
-import { ArrowDown } from 'lucide-react'
 import type { CSSProperties } from 'react'
 import { Button } from '../components/ui/Button'
 
@@ -45,30 +44,6 @@ export function Hero() {
               </Button>
             </div>
           </div>
-        </div>
-
-        <div
-          className="enter mt-14 flex flex-col justify-between gap-4 border-t border-paper/10 pt-5 sm:flex-row sm:items-center"
-          style={delay(600)}
-        >
-          <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-paper/55">
-            Mobile · Software · Games
-          </p>
-          <a
-            href="#studio"
-            className="group inline-flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.2em] text-paper/60 transition-colors hover:text-paper"
-          >
-            Scroll to explore
-            <span className="grid size-7 place-items-center rounded-full border border-paper/15 transition-colors group-hover:border-accent">
-              <ArrowDown
-                className="size-3.5 transition-transform duration-300 group-hover:translate-y-0.5"
-                aria-hidden="true"
-              />
-            </span>
-          </a>
-          <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-paper/55">
-            Est. 2026
-          </p>
         </div>
       </div>
     </section>

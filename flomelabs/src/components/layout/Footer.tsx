@@ -20,11 +20,7 @@ export function Footer() {
             <p className="mt-6 max-w-xs text-sm leading-relaxed text-paper/50">
               An independent digital studio building applications, software products and
               games with long-term intent.
-            </p>
-            <p className="mt-8 font-mono text-[10px] uppercase tracking-[0.2em] text-paper/55">
-              {SITE.location} · Working worldwide
-            </p>
-          </div>
+            </p>          </div>
 
           <nav aria-label="Footer navigation">
             <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-paper/55">
@@ -81,11 +77,7 @@ export function Footer() {
                   Instagram
                 </a>
               </li>
-            </ul>
-            <p className="mt-6 max-w-[22ch] font-mono text-[9px] uppercase leading-relaxed tracking-[0.16em] text-paper/55">
-              Placeholder contact details
-            </p>
-          </div>
+            </ul>          </div>
         </div>
 
         <div className="flex flex-col gap-4 py-8 sm:flex-row sm:items-center sm:justify-between">

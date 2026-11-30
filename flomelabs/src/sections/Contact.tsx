@@ -4,7 +4,6 @@ import { Reveal } from '../components/ui/Reveal'
 
 const DETAILS = [
   { label: 'Email', value: SITE.email, href: `mailto:${SITE.email}` },
-  { label: 'Studio', value: `${SITE.location} · Working worldwide` },
   { label: 'Availability', value: 'Open for 2026 projects' },
 ]
 
@@ -46,14 +45,10 @@ export function Contact() {
                 <ArrowUpRight className="size-4" aria-hidden="true" />
               </span>
             </a>
-
-            <p className="mt-6 font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
-              Placeholder contact details
-            </p>
           </Reveal>
         </div>
 
-        <div className="mt-20 grid gap-8 border-t border-ink/10 pt-8 sm:grid-cols-3">
+        <div className="mt-20 grid gap-8 border-t border-ink/10 pt-8 sm:grid-cols-2">
           {DETAILS.map((detail, index) => (
             <Reveal key={detail.label} delay={index * 0.05}>
               <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted">

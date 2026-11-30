@@ -1,8 +1,6 @@
 import { ArrowUpRight } from 'lucide-react'
 import { Reveal } from '../components/ui/Reveal'
 
-const DISCIPLINES = ['Engineering', 'Design', 'Creativity']
-
 export function Philosophy() {
   return (
     <section id="studio" className="relative overflow-hidden bg-paper text-ink">
@@ -32,17 +30,6 @@ export function Philosophy() {
               />
             </a>
           </Reveal>
-        </div>
-
-        <div className="mt-20 grid gap-4 border-t border-ink/10 pt-6 sm:grid-cols-3">
-          {DISCIPLINES.map((discipline, index) => (
-            <Reveal key={discipline} delay={index * 0.06}>
-              <div className="flex items-baseline gap-3 font-mono text-[10px] uppercase tracking-[0.22em] text-muted">
-                <span className="text-gray">0{index + 1}</span>
-                {discipline}
-              </div>
-            </Reveal>
-          ))}
         </div>
       </div>
     </section>
